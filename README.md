@@ -1,299 +1,230 @@
-# Claw Code
+# ClawCanvas / ClawCanvas
 
-<p align="center">
-  <a href="https://github.com/code-yeongyu/lazycodex">
-    <img src="https://img.shields.io/badge/LazyCodex-codex%20for%20no--brainers-111111?style=for-the-badge&logo=github&logoColor=white" alt="LazyCodex banner" />
-  </a>
-  <a href="https://github.com/Yeachan-Heo/gajae-code">
-    <img src="https://img.shields.io/badge/Gajae--Code-red--claw%20agent%20harness-B22222?style=for-the-badge&logo=github&logoColor=white" alt="Gajae-Code banner" />
-  </a>
-</p>
+> **EN**: An innovative terminal UI layer for AI coding assistants, featuring split-pane layouts and real-time tool visualization.  
+> **中文**: 为 AI 编码助手提供的创新终端 UI 层，支持分屏布局和实时工具可视化。
 
-<p align="center">
-  <a href="https://github.com/code-yeongyu/lazycodex">
-    <img src="https://opengraph.githubassets.com/lazycodex-card/code-yeongyu/lazycodex" alt="LazyCodex GitHub card" width="280" />
-  </a>
-  <a href="https://github.com/Yeachan-Heo/gajae-code">
-    <img src="https://opengraph.githubassets.com/gajae-code-card/Yeachan-Heo/gajae-code" alt="Gajae-Code GitHub card" width="280" />
-  </a>
-</p>
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Rust](https://img.shields.io/badge/Rust-1.75+-orange.svg)](https://www.rust-lang.org)
 
-<h3 align="center">start with the real crab-powered harnesses</h3>
+---
 
-<p align="center">
-  <a href="https://github.com/code-yeongyu/lazycodex"><b>github.com/code-yeongyu/lazycodex</b></a>
-  <br/>
-  <a href="https://github.com/Yeachan-Heo/gajae-code"><b>github.com/Yeachan-Heo/gajae-code</b></a>
-</p>
+## Overview / 项目概述
 
-<p align="center">
-  <a href="https://github.com/code-yeongyu/lazycodex">
-    <img src="https://img.shields.io/badge/Open-LazyCodex-111111?style=flat-square&logo=github&logoColor=white" alt="Open LazyCodex on GitHub" />
-  </a>
-  <a href="https://github.com/Yeachan-Heo/gajae-code">
-    <img src="https://img.shields.io/badge/Open-Gajae--Code-B22222?style=flat-square&logo=github&logoColor=white" alt="Open Gajae-Code on GitHub" />
-  </a>
-</p>
+**English:**
+ClawCanvas is a creative fork of [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) that adds a modern, split-pane terminal UI to the existing AI coding assistant. It was developed by Thanksgiver as a portfolio piece for Agent-related positions in the tech industry.
 
-<p align="center">
-  <a href="https://discord.gg/GtjhvgjnV">
-    <img src="https://img.shields.io/badge/Discord-join%20the%20harness%20lab-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the harness lab on Discord" />
-  </a>
-  <a href="https://discord.gg/4Rt79F7dF">
-    <img src="https://img.shields.io/badge/Discord-join%20the%20crab%20tank-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the crab tank on Discord" />
-  </a>
-</p>
+The project demonstrates advanced Rust programming skills, terminal UI design, and system architecture capabilities. All new features from Phase 2-5 were implemented with zero additional external dependencies, using only the Rust standard library and existing crates.
 
-<p align="center">
-  Join the Discords:
-  <a href="https://discord.gg/GtjhvgjnV"><b>ultraworkers discord</b></a>
-  ·
-  <a href="https://discord.gg/4Rt79F7dF"><b>gajae-code discord</b></a>
-</p>
+**中文:**
+ClawCanvas 是对 [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) 的创意分叉，为现有的 AI 编码助手添加了现代化的分屏终端 UI。本项目由 Thanksgiver 开发，作为申请 Agent 相关技术岗位的求职作品集。
 
-> [!IMPORTANT]
-> **Claw Code is not the serious production project here.**
-> This repository is closer to a museum exhibit than a product pitch, a crustacean-run artifact kept alive by clawed gajaes, swept and labeled by agents, and automatically maintained according to the harnesses above.
->
-> As already described in the project philosophy, this is not meant to be hand-operated like a normal product repo. It is an **agent-managed exhibit**: the harnesses plan, execute, verify, label, and preserve the artifact while the crabs keep the tank running.
->
-> If you want to actually run work, start with **[LazyCodex](https://github.com/code-yeongyu/lazycodex)** or **[Gajae-Code](https://github.com/Yeachan-Heo/gajae-code)**. If you want to inspect the strange little fossil of the Claw Code moment, continue below.
->
-> For the longer public explanation behind this philosophy, see [here](https://x.com/realsigridjin/status/2039472968624185713).
+项目展示了高级 Rust 编程技能、终端 UI 设计和系统架构能力。Phase 2-5 的所有新功能均采用零额外外部依赖实现，仅使用 Rust 标准库和现有 crates。
 
-<p align="center">
-  <a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a>
-  ·
-  <a href="./USAGE.md">Usage</a>
-  ·
-  <a href="./rust/README.md">Rust workspace</a>
-  ·
-  <a href="./PARITY.md">Parity</a>
-  ·
-  <a href="./ROADMAP.md">Roadmap</a>
-  ·
-  <a href="./CONTRIBUTING.md">Contributing</a>
-  ·
-  <a href="./SECURITY.md">Security</a>
-  ·
-  <a href="https://discord.gg/5TUQKqFWd">UltraWorkers Discord</a>
-</p>
+---
 
-<p align="center">
-  <a href="https://star-history.com/#ultraworkers/claw-code&Date">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ultraworkers/claw-code&type=Date&theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ultraworkers/claw-code&type=Date" />
-      <img alt="Star history for ultraworkers/claw-code" src="https://api.star-history.com/svg?repos=ultraworkers/claw-code&type=Date" width="600" />
-    </picture>
-  </a>
-</p>
+## Key Features / 核心特性
 
-<p align="center">
-  <img src="assets/claw-hero.jpeg" alt="Claw Code" width="300" />
-</p>
+### Multi-Layout Canvas UI / 多布局 Canvas UI
 
-Claw Code is the public Rust implementation of the `claw` CLI agent harness.
-The canonical implementation lives in [`rust/`](./rust), and the current source of truth for this repository is **ultraworkers/claw-code**.
+| Feature / 功能 | Description / 描述 |
+|----------------|-------------------|
+| **Three Layout Modes** / 三种布局模式 | Chat-only, Dual-pane, Full-workspace / 单列、双栏、三栏 |
+| **Real-time File Tree** / 实时文件树 | Shows workspace files with modification indicators / 显示工作区文件及修改状态 |
+| **Tool Call History** / 工具调用历史 | Tracks and visualizes tool execution / 追踪并可视化工具执行 |
+| **Execution Duration** / 执行耗时 | Color-coded timing display (green <1s, yellow 1-5s, red >5s) / 颜色编码耗时显示 |
+| **Cost Trend Chart** / 成本趋势图 | ASCII art visualization of spending patterns / ASCII 艺术成本图表 |
+| **Session Comparison** / 会话对比 | Side-by-side diff of session statistics / 并排对比会话统计 |
 
-> [!IMPORTANT]
-> Start with [`USAGE.md`](./USAGE.md) for build, auth, CLI, session, and parity-harness workflows. For file submission/navigation questions, see [Navigation and file context](./docs/navigation-file-context.md). For local OpenAI-compatible models and offline skill installs, see [Local OpenAI-compatible providers and skills setup](./docs/local-openai-compatible-providers.md). Windows users can jump to the PowerShell-first [Windows install and release quickstart](./docs/windows-install-release.md). Make `claw doctor` your first health check after building, use [`rust/README.md`](./rust/README.md) for crate-level details, read [`PARITY.md`](./PARITY.md) for the current Rust-port checkpoint, and see [`docs/container.md`](./docs/container.md) for the container-first workflow.
->
-> **ACP / Zed status:** `claw-code` does not ship an ACP/Zed daemon or JSON-RPC entrypoint yet. Run `claw acp` (or `claw --acp`) for the current status instead of guessing from source layout; `claw acp serve` is currently a discoverability alias only, returns status with exit code 0, and real ACP support remains tracked separately in `ROADMAP.md`. For the public JSON contract, see [`docs/g011-acp-json-rpc-status-contract.md`](./docs/g011-acp-json-rpc-status-contract.md).
-
-## Current repository shape
-
-- **`rust/`** — canonical Rust workspace and the `claw` CLI binary
-- **`USAGE.md`** — task-oriented usage guide for the current product surface
-- **`PARITY.md`** — Rust-port parity status and migration notes
-- **`ROADMAP.md`** — active roadmap and cleanup backlog
-- **`PHILOSOPHY.md`** — project intent and system-design framing
-- **`src/` + `tests/`** — companion Python/reference workspace and audit helpers; not the primary runtime surface
-
-## Quick start
-
-> [!NOTE]
-> [!WARNING]
-> **`cargo install claw-code` installs the wrong thing.** The `claw-code` crate on crates.io is a deprecated stub that places `claw-code-deprecated.exe` — not `claw`. Running it only prints `"claw-code has been renamed to agent-code"`. **Do not use `cargo install claw-code`.** Either build from source (this repo) or install the upstream binary:
-> ```bash
-> cargo install agent-code   # upstream binary — installs 'agent.exe' (Windows) / 'agent' (Unix), NOT 'agent-code'
-> ```
-> This repo (`ultraworkers/claw-code`) is **build-from-source only** — follow the steps below.
+### Layout Modes / 布局模式
 
 ```bash
-# 1. Clone and build
-git clone https://github.com/ultraworkers/claw-code
-cd claw-code/rust
-cargo build --workspace
+# Default: Single column (backward compatible) / 默认：单列（向后兼容）
+claw
 
-# 2. Set your API key (Anthropic API key — not a Claude subscription)
-export ANTHROPIC_API_KEY="sk-ant-..."
+# Two-panel layout: Chat + Tool trace / 双栏布局：聊天 + 工具追踪
+claw --layout dual-pane
 
-# 3. Verify everything is wired correctly
-./target/debug/claw doctor
-
-# 4. Run a prompt
-./target/debug/claw prompt "say hello"
-
-# 5. Start an interactive session
-./target/debug/claw
+# Three-panel layout: Files | Chat | Tools / 三栏布局：文件 | 聊天 | 工具
+claw --layout full-workspace
 ```
 
-> [!NOTE]
-> **Windows (PowerShell):** the binary is `claw.exe`, not `claw`. Use `.\target\debug\claw.exe` or run `cargo run -- prompt "say hello"` to skip the path lookup.
+### Slash Commands / 斜杠命令
 
-### Windows setup
+```
+/help          Show available commands / 显示可用命令
+/layout <mode> Switch layout mode / 切换布局模式
+/clear         Clear the conversation / 清空对话
+/status        Show current session status / 显示当前会话状态
+/sessions      Save and compare sessions / 保存并对比会话
+/exit          Exit the application / 退出应用
+```
 
-**PowerShell is a supported Windows path.** Use whichever shell works for you. The common onboarding issues on Windows are:
+---
 
-1. **Install Rust first** — download from <https://rustup.rs/> and run the installer. Close and reopen your terminal when it finishes.
-2. **Verify Rust is on PATH:**
-   ```powershell
-   cargo --version
-   ```
-   If this fails, reopen your terminal or run the PATH setup from the Rust installer output, then retry.
-3. **Clone and build** (works in PowerShell, Git Bash, or WSL):
-   ```powershell
-   git clone https://github.com/ultraworkers/claw-code
-   cd claw-code/rust
-   cargo build --workspace
-   ```
-4. **Run** (PowerShell — note `.exe` and backslash):
-   ```powershell
-   $env:ANTHROPIC_API_KEY = "sk-ant-..."
-   .\target\debug\claw.exe prompt "say hello"
-   ```
+## Installation / 安装
 
-For release ZIPs, PATH setup, provider switching, and notification smoke checks, see [`docs/windows-install-release.md`](./docs/windows-install-release.md).
+### Prerequisites / 前置要求
 
-**Git Bash / WSL** are optional alternatives, not requirements. If you prefer bash-style paths (`/c/Users/you/...` instead of `C:\Users\you\...`), Git Bash (ships with Git for Windows) works well. In Git Bash, the `MINGW64` prompt is expected and normal — not a broken install.
+- Rust 1.75+ toolchain / Rust 1.75+ 工具链
+- Git / Git
+- A terminal with 256-color support (Windows Terminal, iTerm2, etc.) / 支持 256 色的终端
 
-## Post-build: locate the binary and verify
-
-After running `cargo build --workspace`, the `claw` binary is built but **not** automatically installed to your system. Here's where to find it and how to verify the build succeeded.
-
-### Binary location
-
-After `cargo build --workspace` in `claw-code/rust/`:
-
-**Debug build (default, faster compile):**
-- **macOS/Linux:** `rust/target/debug/claw`
-- **Windows:** `rust/target/debug/claw.exe`
-
-**Release build (optimized, slower compile):**
-- **macOS/Linux:** `rust/target/release/claw`
-- **Windows:** `rust/target/release/claw.exe`
-
-If you ran `cargo build` without `--release`, the binary is in the `debug/` folder.
-
-### Verify the build succeeded
-
-Test the binary directly using its path:
+### Build from Source / 从源码构建
 
 ```bash
-# macOS/Linux (debug build)
-./rust/target/debug/claw --help
-./rust/target/debug/claw doctor
+# Clone the repository / 克隆仓库
+git clone https://github.com/Thanksgiver233/claw-canvas.git
+cd claw-canvas
 
-# Windows PowerShell (debug build)
-.\rust\target\debug\claw.exe --help
-.\rust\target\debug\claw.exe doctor
+# Build the project / 构建项目
+cd rust && cargo build --release
+
+# Run the application / 运行应用
+./target/release/claw --layout full-workspace
 ```
 
-PowerShell smoke commands that do not require live credentials:
-
-```powershell
-$env:CLAW_CONFIG_HOME = Join-Path $env:TEMP "claw config home"
-New-Item -ItemType Directory -Force -Path $env:CLAW_CONFIG_HOME | Out-Null
-Remove-Item Env:\ANTHROPIC_API_KEY, Env:\ANTHROPIC_AUTH_TOKEN, Env:\OPENAI_API_KEY -ErrorAction SilentlyContinue
-.\rust\target\debug\claw.exe help
-.\rust\target\debug\claw.exe status
-.\rust\target\debug\claw.exe config env
-.\rust\target\debug\claw.exe doctor
-```
-
-If these commands succeed, the build is working. `claw doctor` is your first health check — it validates your API key, model access, and tool configuration.
-
-### Optional: Add to PATH
-
-If you want to run `claw` from any directory without the full path, choose one of these approaches:
-
-**Option 1: Symlink (macOS/Linux)**
-```bash
-ln -s $(pwd)/rust/target/debug/claw /usr/local/bin/claw
-```
-Then reload your shell and test:
-```bash
-claw --help
-```
-
-**Option 2: Use `cargo install` (all platforms)**
-
-Build and install to Cargo's default location (`~/.cargo/bin/`, which is usually on PATH):
-```bash
-# From the claw-code/rust/ directory
-cargo install --path . --force
-
-# Then from anywhere
-claw --help
-```
-
-**Option 3: Update shell profile (bash/zsh)**
-
-Add this line to `~/.bashrc` or `~/.zshrc`:
-```bash
-export PATH="$(pwd)/rust/target/debug:$PATH"
-```
-
-Reload your shell:
-```bash
-source ~/.bashrc  # or source ~/.zshrc
-claw --help
-```
-
-### Troubleshooting
-
-- **"command not found: claw"** — The binary is in `rust/target/debug/claw`, but it's not on your PATH. Use the full path `./rust/target/debug/claw` or symlink/install as above.
-- **"permission denied"** — On macOS/Linux, you may need `chmod +x rust/target/debug/claw` if the executable bit isn't set (rare).
-- **Debug vs. release** — If the build is slow, you're in debug mode (default). Add `--release` to `cargo build` for faster runtime, but the build itself will take 5–10 minutes.
-
-> [!NOTE]
-> **Auth:** claw requires an **API key** (`ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, etc.) — Claude subscription login is not a supported auth path.
-
-Run the workspace test suite after verifying the binary works:
+### Quick Start / 快速开始
 
 ```bash
-cd rust
-cargo test --workspace
+# On Windows / 在 Windows 上
+cd D:\claw-code-main\claw-code-main\rust
+cargo run --bin claw -- --layout full-workspace
 ```
 
-## Documentation map
+---
 
-- [`USAGE.md`](./USAGE.md) — quick commands, auth, sessions, config, parity harness
-- [`docs/navigation-file-context.md`](./docs/navigation-file-context.md) — terminal navigation, scrollback, `@path` file context, attachments, and secret-safety guidance
-- [`docs/local-openai-compatible-providers.md`](./docs/local-openai-compatible-providers.md) — Ollama/llama.cpp/vLLM setup, Claw multi-provider positioning, and local skills install checks
-- [`docs/windows-install-release.md`](./docs/windows-install-release.md) — PowerShell-first install, release artifact, provider switching, and Windows/WSL notification smoke paths
-- [`rust/README.md`](./rust/README.md) — crate map, CLI surface, features, workspace layout
-- [`PARITY.md`](./PARITY.md) — parity status for the Rust port
-- [`rust/MOCK_PARITY_HARNESS.md`](./rust/MOCK_PARITY_HARNESS.md) — deterministic mock-service harness details
-- [`ROADMAP.md`](./ROADMAP.md) — active roadmap and open cleanup work
-- [`docs/g004-events-reports-contract.md`](./docs/g004-events-reports-contract.md) — Stream 2 lane event/report contract guidance for consumers
-- [`PHILOSOPHY.md`](./PHILOSOPHY.md) — why the project exists and how it is operated
-- [`CONTRIBUTING.md`](./CONTRIBUTING.md), [`SECURITY.md`](./SECURITY.md), [`SUPPORT.md`](./SUPPORT.md), and [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md) — contribution, vulnerability-reporting, support, and community policies
-- [`LICENSE`](./LICENSE) — MIT license for this repository
+## Project Structure / 项目结构
 
-## Ecosystem
+```
+claw-canvas/
+├── src/                      # 源代码 / Source code
+│   ├── canvas/              # Canvas UI 模块 / Canvas UI modules
+│   │   ├── mod.rs           # 主控制器 (360行) / Main controller
+│   │   ├── file_tree.rs     # 文件树面板 / File tree panel
+│   │   ├── tool_trace.rs    # 工具追踪面板 / Tool trace panel
+│   │   ├── tool_duration.rs # 工具耗时面板 / Duration tracking panel
+│   │   ├── cost_chart.rs    # 成本图表面板 / Cost chart panel
+│   │   ├── session_diff.rs  # 会话对比面板 / Session diff panel
+│   │   ├── status_bar.rs    # 状态栏 / Status bar
+│   │   └── panel.rs         # Panel trait 定义 / Panel trait definition
+│   ├── file_watcher.rs      # 文件监听器 / File watcher
+│   ├── main.rs              # CLI 入口 / CLI entry point
+│   └── input.rs             # REPL 实现 / REPL implementation
+├── docs/                     # 开发文档 / Documentation
+├── tests/                    # 测试代码 / Tests
+├── README.md                 # 项目说明 / Project overview
+├── LICENSE                   # MIT 许可证
+├── BUILD.md                  # 构建指南 / Build guide
+└── Cargo.toml               # Rust 配置 / Rust configuration
+```
 
-Claw Code is built in the open alongside the broader UltraWorkers toolchain:
+---
 
-- [clawhip](https://github.com/Yeachan-Heo/clawhip)
-- [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent)
-- [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode)
-- [oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex)
-- [gajae-code](https://github.com/Yeachan-Heo/gajae-code)
-- [UltraWorkers Discord](https://discord.gg/5TUQKqFWd)
+## Technical Details / 技术细节
 
-## Ownership / affiliation disclaimer
+### Architecture / 架构
 
-- This repository does **not** claim ownership of the original Claude Code source material.
-- This repository is **not affiliated with, endorsed by, or maintained by Anthropic**.
+- **Zero external dependencies** for new features / 新功能零额外依赖
+- **Cross-platform** compatible (Windows, Linux, macOS) / 跨平台兼容
+- **Modular design** with clear separation of concerns / 模块化设计
+- **Backward compatible** with original claw behavior / 向后兼容
+
+### Stack / 技术栈
+
+| Component / 组件 | Technology / 技术 |
+|------------------|-------------------|
+| Language / 语言 | Rust 1.75+ |
+| Terminal UI / 终端 UI | crossterm 0.28 |
+| Async Runtime / 异步运行时 | tokio |
+| REPL / 命令行编辑 | rustyline 15 |
+| Serialization / 序列化 | serde + serde_json |
+
+### Testing / 测试
+
+```bash
+# Run all tests / 运行所有测试
+cargo test -p rusty-claude-cli
+
+# Run canvas-specific tests / 运行 Canvas 测试
+cargo test -p rusty-claude-cli -- canvas
+
+# Run file watcher tests / 运行文件监听测试
+cargo test -p rusty-claude-cli -- file_watcher
+```
+
+**Test Coverage / 测试覆盖:**
+- 22 unit tests / 22 个单元测试
+- All passing / 全部通过
+- Core functionality covered / 覆盖核心功能
+
+---
+
+## Development / 开发
+
+### Adding New Panels / 添加新面板
+
+```rust
+// Example: Add a new panel / 示例：添加新面板
+pub struct MyNewPanel {
+    // Your fields / 你的字段
+}
+
+impl Panel for MyNewPanel {
+    fn render(&self, out: &mut impl Write, ...) -> io::Result<()> {
+        // Implementation / 实现
+    }
+}
+```
+
+### Extending Functionality / 扩展功能
+
+The modular architecture allows easy extension: / 模块化架构便于扩展：
+
+```rust
+// Integration example / 集成示例
+canvas.trace_tool_call("bash", "ls -la", "running");
+canvas.complete_tool_call();
+```
+
+---
+
+## Author / 作者
+
+**Thanksgiver233** / **作者**
+
+- GitHub: [@Thanksgiver233](https://github.com/Thanksgiver233)
+- Focus: AI coding assistants, terminal UIs, Rust systems programming / 专注领域：AI 编码助手、终端 UI、Rust 系统编程
+- Background: Graduate student specializing in Agent systems / 背景：Agent 系统方向研究生
+
+---
+
+## License / 许可证
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.  
+本项目采用 MIT 许可证 - 详见 [LICENSE](LICENSE) 文件。
+
+---
+
+## Acknowledgments / 致谢
+
+- [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) - Original project / 原始项目
+- [crossterm](https://github.com/crossterm-rs/crossterm) - Terminal manipulation / 终端操作库
+- [rustyline](https://github.com/nicolaas/rustyline) - REPL functionality / REPL 功能
+
+---
+
+## Roadmap / 路线图
+
+- [x] Phase 1: Project analysis / 项目分析
+- [x] Phase 2: Canvas UI redesign / Canvas UI 重构
+- [x] Phase 3: Integration with main program / 主程序集成
+- [x] Phase 4: Real-time file watcher / 实时文件监听
+- [x] Phase 5: Advanced features / 高级功能
+- [ ] Phase 6: Remote monitoring via WebSocket / WebSocket 远程监控
+- [ ] Phase 7: Plugin system / 插件系统
+- [ ] Phase 8: Theming and customization / 主题定制
+
+---
+
+**Version:** 1.0.0 | **版本:** 1.0.0  
+**Last Updated:** 2026-08-18 | **最后更新:** 2026-08-18
